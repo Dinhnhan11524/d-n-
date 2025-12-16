@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Bài Tập</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar Menu -->
+        <aside class="sidebar">
+            <div class="menu-header">
+                <h2>MENU BÀI TẬP</h2>
+            </div>
+            <nav class="menu-nav">
+                <ul class="menu-list">
+                    <li><a href="#my-page" class="menu-item" data-page="my-page">
+                        <span class="arrow">▶</span> My Page
+                    </a></li>
+                    <li><a href="#home-screen" class="menu-item" data-page="home-screen">
+                        <span class="arrow">▶</span> Home Screen
+                    </a></li>
+                    <li><a href="#bmi-form" class="menu-item" data-page="bmi-form">
+                        <span class="arrow">▶</span> BMI Form
+                    </a></li>
+                    <li><a href="#change-color" class="menu-item" data-page="change-color">
+                        <span class="arrow">▶</span> Change Color
+                    </a></li>
+                    <li><a href="#counter" class="menu-item" data-page="counter">
+                        <span class="arrow">▶</span> Counter
+                    </a></li>
+                    <li><a href="#feedback" class="menu-item" data-page="feedback">
+                        <span class="arrow">▶</span> Feedback
+                    </a></li>
+                    <li><a href="#login" class="menu-item active" data-page="login">
+                        <span class="arrow">▶</span> Login
+                    </a></li>
+                    <li><a href="#register" class="menu-item" data-page="register">
+                        <span class="arrow">▶</span> Register
+                    </a></li>
+                    <li><a href="#danger-page" class="menu-item" data-page="danger-page">
+                        <span class="arrow">▶</span> Danger Page
+                    </a></li>
+                    <li><a href="#my-product" class="menu-item" data-page="my-product">
+                        <span class="arrow">▶</span> My Product
+                    </a></li>
+                    <li><a href="#news-list" class="menu-item" data-page="news-list">
+                        <span class="arrow">▶</span> News List
+                    </a></li>
+                    <li><a href="#profile" class="menu-item" data-page="profile">
+                        <span class="arrow">▶</span> Profile
+                    </a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- My Page -->
+            <div id="my-page" class="page hidden">
+                <h1>My Page</h1>
+                <p>Đây là trang My Page của bạn. Bạn có thể thêm nội dung và chức năng tùy chỉnh vào đây.</p>
+            </div>
+
+            <!-- Home Screen -->
+            <div id="home-screen" class="page hidden">
+                <h1>Home Screen</h1>
+                <p>Chào mừng đến với Home Screen! Đây là trang chủ của ứng dụng.</p>
+            </div>
+
+            <!-- BMI Form -->
+            <div id="bmi-form" class="page hidden">
+                <h1>BMI Form</h1>
+                <form class="bmi-form">
+                    <div class="form-group">
+                        <label for="height">Chiều cao (cm):</label>
+                        <input type="number" id="height" name="height" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="weight">Cân nặng (kg):</label>
+                        <input type="number" id="weight" name="weight" required>
+                    </div>
+                    <button type="submit">Tính BMI</button>
+                    <div id="bmi-result" class="result"></div>
+                </form>
+            </div>
+
+            <!-- Change Color -->
+            <div id="change-color" class="page hidden">
+                <h1>Change Color</h1>
+                <div class="color-controls">
+                    <button id="color-red" class="color-btn" data-color="#ff6b6b">Đỏ</button>
+                    <button id="color-blue" class="color-btn" data-color="#4ecdc4">Xanh</button>
+                    <button id="color-green" class="color-btn" data-color="#95e1d3">Xanh lá</button>
+                    <button id="color-purple" class="color-btn" data-color="#aa96da">Tím</button>
+                    <button id="color-yellow" class="color-btn" data-color="#fce38a">Vàng</button>
+                </div>
+                <div id="color-display" class="color-display">
+                    <p>Nhấn vào các nút bên trên để thay đổi màu sắc</p>
+                </div>
+            </div>
+
+            <!-- Counter -->
+            <div id="counter" class="page hidden">
+                <h1>Counter</h1>
+                <div class="counter-container">
+                    <button id="decrease" class="counter-btn">-</button>
+                    <span id="count-value" class="count-value">0</span>
+                    <button id="increase" class="counter-btn">+</button>
+                </div>
+                <button id="reset" class="reset-btn">Reset</button>
+            </div>
+
+            <!-- Feedback -->
+            <div id="feedback" class="page hidden">
+                <h1>Feedback</h1>
+                <form class="feedback-form">
+                    <div class="form-group">
+                        <label for="feedback-name">Tên của bạn:</label>
+                        <input type="text" id="feedback-name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="feedback-email">Email:</label>
+                        <input type="email" id="feedback-email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="feedback-message">Nội dung phản hồi:</label>
+                        <textarea id="feedback-message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit">Gửi phản hồi</button>
+                </form>
+            </div>
+
+            <!-- Login -->
+            <div id="login" class="page">
+                <h1>Login</h1>
+                <form class="login-form">
+                    <div class="form-group">
+                        <label for="username">Tên đăng nhập:</label>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Mật khẩu:</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <button type="submit">Đăng nhập</button>
+                </form>
+            </div>
+
+            <!-- Register -->
+            <div id="register" class="page hidden">
+                <h1>Register</h1>
+                <form class="register-form">
+                    <div class="form-group">
+                        <label for="reg-username">Tên đăng nhập:</label>
+                        <input type="text" id="reg-username" name="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-email">Email:</label>
+                        <input type="email" id="reg-email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">Mật khẩu:</label>
+                        <input type="password" id="reg-password" name="password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-confirm-password">Xác nhận mật khẩu:</label>
+                        <input type="password" id="reg-confirm-password" name="confirm-password" required>
+                    </div>
+                    <button type="submit">Đăng ký</button>
+                </form>
+            </div>
+
+            <!-- Danger Page -->
+            <div id="danger-page" class="page hidden">
+                <h1>Danger Page</h1>
+                <div class="danger-content">
+                    <p class="warning">⚠️ CẢNH BÁO: Trang này chứa các thao tác nguy hiểm!</p>
+                    <p>Hãy cẩn thận khi sử dụng các chức năng trong trang này.</p>
+                </div>
+            </div>
+
+            <!-- My Product -->
+            <div id="my-product" class="page hidden">
+                <h1>My Product</h1>
+                <div class="product-list">
+                    <div class="product-item">
+                        <h3>Sản phẩm 1</h3>
+                        <p>Mô tả sản phẩm 1</p>
+                    </div>
+                    <div class="product-item">
+                        <h3>Sản phẩm 2</h3>
+                        <p>Mô tả sản phẩm 2</p>
+                    </div>
+                    <div class="product-item">
+                        <h3>Sản phẩm 3</h3>
+                        <p>Mô tả sản phẩm 3</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- News List -->
+            <div id="news-list" class="page hidden">
+                <h1>News List</h1>
+                <div class="news-list">
+                    <div class="news-item">
+                        <h3>Tin tức 1</h3>
+                        <p>Nội dung tin tức 1...</p>
+                        <small>Ngày đăng: 12/12/2025</small>
+                    </div>
+                    <div class="news-item">
+                        <h3>Tin tức 2</h3>
+                        <p>Nội dung tin tức 2...</p>
+                        <small>Ngày đăng: 11/12/2025</small>
+                    </div>
+                    <div class="news-item">
+                        <h3>Tin tức 3</h3>
+                        <p>Nội dung tin tức 3...</p>
+                        <small>Ngày đăng: 10/12/2025</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile -->
+            <div id="profile" class="page hidden">
+                <h1>Profile</h1>
+                <div class="profile-content">
+                    <div class="profile-avatar">
+                        <div class="avatar-placeholder">👤</div>
+                    </div>
+                    <div class="profile-info">
+                        <p><strong>Tên:</strong> Nguyễn Văn A</p>
+                        <p><strong>Email:</strong> example@email.com</p>
+                        <p><strong>Số điện thoại:</strong> 0123456789</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
